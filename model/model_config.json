@@ -1,0 +1,26 @@
+{
+  "class_names": [
+    "normal",
+    "pneumonia"
+  ],
+  "thresholds": {
+    "pneumonia": 0.55,
+    "normal": 0.45
+  },
+  "tensorflow_version": "2.21.0",
+  "metrics": {
+    "test_accuracy": 0.9564220183486238,
+    "sensitivity": 0.9664,
+    "specificity": 0.9311740890688259,
+    "roc_auc": 0.9911643724696356,
+    "uncertain_rate": 0.010321100917431193,
+    "missed_pneumonia_rate": 0.0304,
+    "false_alarm_rate": 0.06072874493927125,
+    "decided_accuracy": 0.9606025492468134,
+    "images": {
+      "train": 4085,
+      "val": 899,
+      "test": 872
+    }
+  }
+}
