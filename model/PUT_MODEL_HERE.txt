@@ -1,0 +1,7 @@
+ضع هنا الملفين اللي هيطلعوا من Colab بعد التدريب:
+  1) pneumonia_model.keras
+  2) model_config.json
+
+Put the two files produced by the Colab notebook here:
+  1) pneumonia_model.keras
+  2) model_config.json

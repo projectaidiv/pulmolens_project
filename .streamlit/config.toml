@@ -1,0 +1,15 @@
+[theme]
+base = "light"
+primaryColor = "#3558E6"
+backgroundColor = "#FFFFFF"
+secondaryBackgroundColor = "#F5F7FC"
+textColor = "#0F172A"
+
+[server]
+maxUploadSize = 10
+# مطلوب عشان رفع الصور يشتغل جوه Hugging Face Spaces
+enableXsrfProtection = false
+enableCORS = false
+
+[browser]
+gatherUsageStats = false
